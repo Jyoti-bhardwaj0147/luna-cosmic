@@ -190,7 +190,7 @@ export function HomeExperience() {
 
       {/* Lunar calendar section: start */}
       <section className="relative pt-12 pb-12 sm:pb-16 lg:pt-16 lg:pb-20">
-        <div aria-hidden="true" className="luna-calendar-background luna-section-shadow pointer-events-none absolute inset-0 bg-[url('/images/bg-calendar.png')] bg-cover bg-center">
+        <div aria-hidden="true" className="luna-calendar-background luna-section-shadow pointer-events-none absolute inset-0 bbg-[url('/images/bg-calendar.png')] bg-cover bg-center">
           <div className="absolute inset-0 bg-background/30" />
         </div>
         <Container className="relative">

@@ -65,7 +65,7 @@ export default function PhasesPage() {
   return (
     <main
       id="main-content"
-      className="relative isolate overflow-hidden py-10 sm:py-14"
+      className="relative isolate grid grow grid-cols-1 content-center overflow-hidden py-10 sm:py-14"
     >
       <div
         aria-hidden="true"

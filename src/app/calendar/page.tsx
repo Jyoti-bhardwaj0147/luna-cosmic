@@ -15,7 +15,7 @@ export default function CalendarPage() {
   return (
     <main
       id="main-content"
-      className="relative isolate py-10 sm:py-14 bg-[url('/images/bg-calendar.png')] bg-cover bg-center bg-fixed"
+      className="relative isolate grid grow grid-cols-1 content-center py-10 sm:py-14 bg-[url('/images/bg-calendar.png')] bg-cover bg-center bg-fixed"
     >
       <div
         aria-hidden="true"

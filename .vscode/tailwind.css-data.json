@@ -1,0 +1,8 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    { "name": "@custom-variant", "description": "Define a custom Tailwind variant." },
+    { "name": "@theme", "description": "Define Tailwind theme variables." },
+    { "name": "@apply", "description": "Apply Tailwind utilities to a CSS rule." }
+  ]
+}

@@ -136,6 +136,36 @@ html {
   overflow-x: clip;
 }
 
+@media (forced-colors: none) {
+  html {
+    --luna-scrollbar-thumb: var(--color-gray-700);
+  }
+
+  html:is(.light, [data-theme="light"]) {
+    --luna-scrollbar-thumb: var(--color-gray-200);
+  }
+
+  html::-webkit-scrollbar {
+    @apply w-4.5;
+  }
+
+  html::-webkit-scrollbar-track {
+    @apply rounded-full bg-transparent;
+  }
+
+  html::-webkit-scrollbar-thumb {
+    @apply rounded-full border-[0.30rem] border-transparent bg-clip-padding;
+    background-color: var(--luna-scrollbar-thumb);
+  }
+
+  @supports not selector(::-webkit-scrollbar) {
+    html {
+      scrollbar-width: thin;
+      scrollbar-color: var(--luna-scrollbar-thumb) transparent;
+    }
+  }
+}
+
 body {
   min-height: 100%;
   margin: 0;
@@ -200,6 +230,7 @@ button {
 .cosmic-shell {
   --luna-header-height: 72px;
   min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   flex-direction: column;
 }
@@ -215,6 +246,9 @@ button {
 }
 
 .luna-home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
   min-height: 100vh;
   min-height: 100svh;
   padding-top: calc(var(--luna-header-height) + 2.5rem);
