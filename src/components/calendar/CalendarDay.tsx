@@ -69,7 +69,9 @@ export function CalendarDay({
           {date.day}
         </span>
         {!isCurrentMonth ? (
-          <span className={`absolute bottom-1 text-[0.5rem] font-semibold uppercase leading-none tracking-wide sm:bottom-auto sm:right-1.5 sm:top-1.5 ${isToday ? "max-sm:hidden" : ""}`}>
+          <span
+            className={`absolute bottom-1 text-[0.5rem] font-semibold uppercase leading-none tracking-wide sm:bottom-auto sm:right-1.5 sm:top-1.5 ${isToday ? "max-sm:hidden" : ""}`}
+          >
             {formatLocalDate(date, shortMonthOptions)}
           </span>
         ) : null}
